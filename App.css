@@ -1,0 +1,166 @@
+
+/* * {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+header
+{
+  width: 100%;
+  height: 50px;
+  background-color: #1b1b71;
+  color: aliceblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.aboutme
+{
+  padding: 20px;
+}
+
+.skills
+{
+  padding: 20px;
+}
+
+ol
+{
+  padding-left: 20px;
+}
+
+.footer
+{
+  width: 100%;
+  height: 50px;
+  background-color: #1b1b71;
+  color: aliceblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 130px;
+} */
+
+/* Props Concept */
+
+/* *
+{
+  margin: 0px;
+  padding: 0px;
+}
+
+div > h1
+{
+  width: 100%;
+  height: 50px;
+  background-color: #1b1b71;
+  color: aliceblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0px;
+  padding: 0px;
+} */
+
+
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f6f8;
+}
+
+.card {
+  width: 400px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+.upload-btn {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.upload-btn:hover {
+  background-color: #0056b3;
+}
+
+.file-input {
+  display: none;
+}
+
+.preview-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.like-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.like-btn {
+  font-size: 24px;
+  border: none;
+  background: none;
+  color: gray;
+  cursor: pointer;
+}
+
+.liked {
+  color: red;
+}
+
+.comment-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.comment-input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.comment-btn {
+  padding: 8px 12px;
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.comment-btn:hover {
+  background-color: darkgreen;
+}
+
+.comments-box {
+  text-align: left;
+}
+
+.comments-box ul {
+  padding-left: 20px;
+}
+
+.comments-box li {
+  margin-bottom: 8px;
+}
